@@ -4,7 +4,7 @@ This chart deploys [n8n](https://n8n.io) with PostgreSQL, workflow workers, exte
 
 | Chart version | App version |
 | ------------- | ----------- |
-| 0.3.67         | 3.4.4      |
+| 0.3.68         | 3.4.5      |
 
 ## Prerequisites
 
