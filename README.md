@@ -9,7 +9,7 @@ Helm charts published to an OCI registry.
 
 | Chart               | Chart version | App version | Description         |
 | ------------------- | ------------- | ----------- | ------------------- |
-| [n8n](./charts/n8n) | 0.3.71         | 3.5.6      | Workflow automation |
+| [n8n](./charts/n8n) | 0.3.72         | 3.5.6      | Workflow automation |
 
 ## Usage
 
